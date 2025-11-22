@@ -1,0 +1,96 @@
+/* Arka plan renk geçişi */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #6e7ffc, #44ffe6, #ff63c3);
+    background-size: 400% 400%;
+    animation: gradientBG 10s ease infinite;
+    padding-top: 40px;
+}
+
+/* Arka plan animasyonu */
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.container {
+    width: 500px;
+    margin: auto;
+    background: rgba(255, 255, 255, 0.85);
+    padding: 25px;
+    border-radius: 15px;
+    backdrop-filter: blur(5px);
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+}
+
+.title {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+#search {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    border: 2px solid #999;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+#search:focus {
+    border-color: #6e7ffc;
+    box-shadow: 0 0 10px rgba(110,127,252,0.6);
+}
+
+#productList {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Ürün kartları */
+.card {
+    background: #ffffff;
+    padding: 14px;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: 500;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    transition: transform 0.2s ease, background 0.3s;
+}
+
+/* Hover efekti */
+.card:hover {
+    transform: scale(1.03);
+    background: #e8ffef;
+}
+
+/* Bulunamadı mesajı */
+#notFound {
+    display: none;
+    margin-top: 15px;
+    text-align: center;
+    font-size: 17px;
+    font-weight: bold;
+    color: #b80000;
+
+    animation: fadeAnim 1s ease infinite alternate;
+}
+
+/* Uyarı animasyonu (nefes efekti) */
+@keyframes fadeAnim {
+    0% { opacity: 0.6; }
+    100% { opacity: 1; }
+}
+
+/* Highlight edilen kelime */
+mark {
+    background: yellow;
+    padding: 2px 4px;
+    border-radius: 4px;
+}
